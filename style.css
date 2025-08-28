@@ -1,0 +1,51 @@
+body{
+    color: white;
+    background-color: rgb(31, 29, 29);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.container{
+    margin-top: 80px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.card {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(31, 29, 29);
+    width: 700px;
+    height: 800px;
+    box-shadow: 1px 1px 4px 2px rgb(94, 89, 89);
+    border-radius: 20px;
+    backdrop-filter:blur(10px);
+}
+img{
+    width: 500px;
+    height: 400px;
+}
+
+button{
+    margin-top: 50px;
+    width: 200px;
+    height: 40px;
+    background-color: rgb(31, 29, 29);
+    outline: none;
+    border: none;
+    color: white;
+    border-radius: 20px;
+    background-color: rgb(19, 100, 250);
+}
+button:hover{
+    background-color: rgb(35, 76, 151);
+}
+.imagem {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(95, 85, 85);
+    width: 550px;
+    height: 450px;
+    border-radius: 20px;
+}
